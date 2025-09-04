@@ -1,0 +1,130 @@
+2025-09-03T06:32:44+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 757d321fe5f22b6c9ef2ebc770a10657 with id 750
+2025-09-03T06:33:14+00:00 NOTICE abandoned_cart.success :: email: chakramanijoshi+inspection@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=757d321fe5f22b6c9ef2ebc770a10657
+2025-09-03T06:33:15+00:00 NOTICE cart.member.updated :: Updated chakramanijoshi+inspection@gmail.com subscriber status to transactionaland language to en
+2025-09-03T06:33:24+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3537 with id 751
+2025-09-03T06:33:26+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:33:26+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:33:26+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:33:27+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:33:27+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:33:27+00:00 NOTICE debug :: Order ID 3537 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/certificates/test-certificate/?course_id=286&user=71&cert-nonce=fe7f1ba5da
+        )
+
+)
+2025-09-03T06:33:27+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:33:28+00:00 NOTICE debug :: Order ID 3537 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-03T06:33:28+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:33:28+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:34:42+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 757d321fe5f22b6c9ef2ebc770a10657 with id 753
+2025-09-03T06:35:53+00:00 NOTICE abandoned_cart.success :: email: chakramanijoshi+inspection@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=757d321fe5f22b6c9ef2ebc770a10657
+2025-09-03T06:35:56+00:00 NOTICE order.member.updated :: Updated chakramanijoshi+inspection@gmail.com subscriber status to subscribedand language to en
+2025-09-03T06:35:56+00:00 NOTICE order_submit.success :: addStoreOrder :: #3537 :: email: chakramanijoshi+inspection@gmail.com :: landing site https://residentialfiresafety.co.uk/certificates/test-certificate/?course_id=286&user=71&cert-nonce=fe7f1ba5da :: abandoned cart deleted [757d321fe5f22b6c9ef2ebc770a10657]
+2025-09-03T06:36:19+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3539 with id 754
+2025-09-03T06:36:20+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:22+00:00 NOTICE debug :: Order ID 3539 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/checkout/order-received/3537/?key=wc_order_YiJyuv5vVT6Q5
+        )
+
+)
+2025-09-03T06:36:22+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:22+00:00 NOTICE debug :: Order ID 3539 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-03T06:36:22+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:31+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3541 with id 756
+2025-09-03T06:36:43+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:43+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:44+00:00 NOTICE debug :: Order ID 3541 was pending and is now failed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-03T06:36:57+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:58+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:59+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:59+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:36:59+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:37:00+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:37:00+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:37:01+00:00 NOTICE debug :: Order ID 3541 was failed and is now processing :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-03T06:37:01+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:37:01+00:00 NOTICE debug :: Order ID 3541 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-03T06:37:01+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:38:11+00:00 NOTICE order.member.updated :: Updated chakramanijoshi+inspection@gmail.com subscriber status to subscribedand language to en
+2025-09-03T06:38:11+00:00 NOTICE order_submit.success :: addStoreOrder :: #3539 :: email: chakramanijoshi+inspection@gmail.com :: landing site https://residentialfiresafety.co.uk/checkout/order-received/3537/?key=wc_order_YiJyuv5vVT6Q5
+2025-09-03T06:38:13+00:00 NOTICE order.member.updated :: Updated chakramanijoshi+inspection@gmail.com subscriber status to subscribedand language to en
+2025-09-03T06:38:13+00:00 NOTICE order_submit.success :: addStoreOrder :: #3541 :: email: chakramanijoshi+inspection@gmail.com :: landing site https://residentialfiresafety.co.uk/checkout/order-received/3537/?key=wc_order_YiJyuv5vVT6Q5
+2025-09-03T06:51:05+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3544 with id 759
+2025-09-03T06:51:05+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:51:05+00:00 NOTICE debug :: Order ID 3544 was pending and is now on-hold :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-03T06:51:33+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 3547 with id 761
+2025-09-03T06:51:33+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 762
+2025-09-03T06:51:40+00:00 NOTICE product_submit.success :: upsert :: #3547
+2025-09-03T06:51:41+00:00 NOTICE product_category_submit.success :: #17
+2025-09-03T06:52:12+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 3548 with id 766
+2025-09-03T06:52:13+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 767
+2025-09-03T06:52:20+00:00 NOTICE product_submit.success :: upsert :: #3548
+2025-09-03T06:52:21+00:00 NOTICE product_category_submit.success :: #17
+2025-09-03T06:52:53+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3549 with id 770
+2025-09-03T06:52:55+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:52:55+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:52:55+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:52:55+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:52:55+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:52:57+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T06:52:57+00:00 NOTICE debug :: Order ID 3544 was on-hold and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-03T06:52:57+00:00 NOTICE debug :: Order ID 3549 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/checkout/order-received/3544/?key=wc_order_aVCTz5upJZJui
+        )
+
+)
+2025-09-03T06:54:23+00:00 NOTICE order_process :: Order #3549 skipped, user #2 user role is not in the list
+2025-09-03T06:56:20+00:00 NOTICE order_process :: Order #3544 skipped, user #2 user role is not in the list
+2025-09-03T07:00:32+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 757d321fe5f22b6c9ef2ebc770a10657 with id 775
+2025-09-03T07:00:57+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3555 with id 776
+2025-09-03T07:00:57+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-03T07:00:58+00:00 NOTICE debug :: Order ID 3555 was pending and is now on-hold :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-03T07:01:52+00:00 NOTICE abandoned_cart.success :: email: chakramanijoshi+inspection@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=757d321fe5f22b6c9ef2ebc770a10657

@@ -1,0 +1,150 @@
+<?xml version="1.0" ?>
+<manifest identifier="ogM7aZpiwqr7kjk4p60rIzlUv6Wg7ASEyIZ6svqC" version="1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location> 
+  </metadata>
+  <organizations default="articulate_rise">
+      <organization identifier="articulate_rise">
+      <title>Fire alarm testing</title>
+      <item identifier="i1" identifierref="r1" isvisible="true">
+        <title>Fire alarm testing</title>
+        <adlcp:datafromlms>eyJjcHYiOiJ5SVo2c3ZxQyIsInJsZCI6ZmFsc2V9</adlcp:datafromlms>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="r1" type="webcontent" adlcp:scormtype="sco" href="scormdriver/indexAPI.html">
+      <!-- SCORMDRIVER STUFF -->
+      <file href="scormdriver/indexAPI.html" />
+      <file href="scormdriver/preloadIntegrity.js" />
+      <file href="scormdriver/driverOptions.js" />
+      <file href="scormdriver/AICCComm.html" />
+      <file href="scormdriver/auto-scripts/AutoBookmark.js" />
+      <file href="scormdriver/auto-scripts/AutoCompleteSCO.js" />
+      <file href="scormdriver/auto-scripts/CourseExit.js" />
+      <file href="scormdriver/blank.html" />
+      <file href="scormdriver/goodbye.html" />
+      <file href="scormdriver/scormdriver.js" />
+      <file href="scormdriver/browsersniff.js" />
+
+      <!-- RUNTIME COMMON STUFF -->
+      <file href="scormcontent/index.html" />
+
+      
+        <file href="scormcontent/lib/fonts/icomoon.ttf"/>
+        <file href="scormcontent/lib/fonts/icomoon.woff"/>
+
+        <file href="scormcontent/lib/icomoon.css"/>
+        <file href="scormcontent/lib/player-0.0.11.min.js"/>
+        <file href="scormcontent/lib/lzwcompress.js"/>
+      
+
+      <!-- FRONTEND BUNDLE ASSETS -->
+      <file href="scormcontent/lib/rise/14883ac2.js" />
+<file href="scormcontent/lib/rise/5b7e2444.css" />
+<file href="scormcontent/lib/rise/1891364f.js" />
+<file href="scormcontent/lib/rise/ce4639d6.css" />
+<file href="scormcontent/lib/rise/d6ddc955.js" />
+<file href="scormcontent/lib/rise/254e83dc.js" />
+<file href="scormcontent/lib/rise/c82cca6a.js" />
+<file href="scormcontent/lib/rise/40b4cf18.js" />
+<file href="scormcontent/lib/rise/b2cebec4.js" />
+<file href="scormcontent/lib/rise/d1541c3c.js" />
+<file href="scormcontent/lib/rise/48ed4c70.js" />
+<file href="scormcontent/lib/rise/0bcec83e.js" />
+<file href="scormcontent/lib/rise/bd8404c0.js" />
+<file href="scormcontent/lib/mondrian/entry.js" />
+<file href="scormcontent/lib/mondrian/ab103845.js" />
+<file href="scormcontent/lib/mondrian/d42d1610.js" />
+<file href="scormcontent/lib/mondrian/67d86838.js" />
+<file href="scormcontent/lib/mondrian/09e37aee.js" />
+<file href="scormcontent/lib/mondrian/196251cf.js" />
+<file href="scormcontent/lib/sandbox/sandbox.html" />
+<file href="scormcontent/lib/sandbox/38319acc.js" />
+<file href="scormcontent/lib/sandbox/4adfab46.css" />
+
+
+      <!-- RUNTIME CONTENT STUFF -->
+      <file href="scormcontent/lib/fonts/Poppins-BoldItalic.woff" />
+<file href="scormcontent/lib/fonts/Poppins-Bold.woff" />
+<file href="scormcontent/lib/fonts/Poppins-SemiBoldItalic.woff" />
+<file href="scormcontent/lib/fonts/Poppins-SemiBold.woff" />
+<file href="scormcontent/lib/fonts/Poppins-Italic.woff" />
+<file href="scormcontent/lib/fonts/Poppins-Regular.woff" />
+<file href="scormcontent/lib/fonts/Inter-Medium.woff" />
+<file href="scormcontent/lib/fonts/Inter-Black.woff" />
+<file href="scormcontent/lib/fonts/Inter-Bold.woff" />
+<file href="scormcontent/lib/fonts/Inter-Regular.woff" />
+<file href="scormcontent/lib/fonts/Inter-Light.woff" />
+<file href="scormcontent/assets/small.png" />
+<file href="scormcontent/assets/stock-image.jpg" />
+<file href="scormcontent/assets/a%20maintenance%20woman%20working%20.jpg" />
+<file href="scormcontent/assets/Fire%20in%20electric%20cupboard.jpg" />
+<file href="scormcontent/assets/smoking%20access%20hatch.jpg" />
+<file href="scormcontent/assets/distress%20call2.jpg" />
+<file href="scormcontent/assets/woman%20near%20edge%20of%20building%20smoke%20.jpg" />
+<file href="scormcontent/assets/a%20british%20fire%20engin.jpg" />
+<file href="scormcontent/assets/a%20woman%20oxygen%20mask.jpg" />
+<file href="scormcontent/assets/SqNY4I/stock-image.jpg" />
+<file href="scormcontent/assets/6niDqz/mountains.jpg" />
+<file href="scormcontent/assets/Legislation%20image.png" />
+<file href="scormcontent/assets/British%20Standard%20background.jpg" />
+<file href="scormcontent/assets/OSZD0G/British%20Standard%20background.jpg" />
+<file href="scormcontent/assets/NFCC.jpg" />
+<file href="scormcontent/assets/city.jpg" />
+<file href="scormcontent/assets/Yxju-K/British%20Standard%20background.jpg" />
+<file href="scormcontent/assets/paraglide.jpg" />
+<file href="scormcontent/assets/7Txo1z/stock-image.jpg" />
+<file href="scormcontent/assets/49.jpg" />
+<file href="scormcontent/assets/dry%20riser%20inlet.jpg" />
+<file href="scormcontent/assets/Inlet%20door.jpg" />
+<file href="scormcontent/assets/Inlet.jpg" />
+<file href="scormcontent/assets/Inlet%20valves.jpg" />
+<file href="scormcontent/assets/-_zDoE/dry%20riser%20inlet.jpg" />
+<file href="scormcontent/assets/wkftXt/49.jpg" />
+<file href="scormcontent/assets/Door.jpg" />
+<file href="scormcontent/assets/Dry%20riser%20lock.jpg" />
+<file href="scormcontent/assets/Valve%20cover.jpg" />
+<file href="scormcontent/assets/Valve%20cover%20release.jpg" />
+<file href="scormcontent/assets/valve%20closed.jpg" />
+<file href="scormcontent/assets/Valve%20handle.jpg" />
+<file href="scormcontent/assets/Valve%20open.jpg" />
+<file href="scormcontent/assets/Water%20out%20of%20a%20dry%20riser.jpg" />
+<file href="scormcontent/assets/Bx3gi0/valve%20closed.jpg" />
+<file href="scormcontent/assets/xJgw5n/Valve%20cover.jpg" />
+<file href="scormcontent/assets/Door%20with%20key.jpg" />
+<file href="scormcontent/assets/Air%20release%20valve.jpg" />
+<file href="scormcontent/assets/-ZiWKN/49.jpg" />
+<file href="scormcontent/assets/Dry%20riser%20checklist.png" />
+<file href="scormcontent/assets/Information%20to%20residents%20checklist%20-%20Dry%20Riser.png" />
+<file href="scormcontent/assets/83qPH8/Dry%20riser%20checklist.png" />
+<file href="scormcontent/assets/Information%20to%20residents%20checklist.png" />
+<file href="scormcontent/assets/j8U-DC/quote_background.jpg" />
+<file href="scormcontent/assets/legislation.png" />
+<file href="scormcontent/assets/dry%20riser%20visual.mp4" />
+<file href="scormcontent/assets/dry%20riser%20visual.jpg" />
+<file href="scormcontent/assets/Dry%20riser%20inspection.vtt" />
+<file href="scormcontent/assets/yXyCsT/legislation.png" />
+<file href="scormcontent/assets/Who%20to%20report.jpg" />
+<file href="scormcontent/assets/dark-style-sky-nighttime.jpg" />
+<file href="scormcontent/assets/Image%20PIB%20Code%20of%20practice.jpg" />
+<file href="scormcontent/assets/PIB%20Dry%20riser.mp4" />
+<file href="scormcontent/assets/PIB%20Dry%20riser.jpg" />
+<file href="scormcontent/assets/Dry%20riser%20PIB.vtt" />
+<file href="scormcontent/assets/wxy160/Legislation%20image.png" />
+<file href="scormcontent/assets/PIB%20Guidance.png" />
+<file href="scormcontent/assets/05a57942-0dd4-49dc-8238-57b6d9fcc1c7-firefighters140.jpg" />
+<file href="scormcontent/assets/LyWIOtBIwzb4W6Qo.png" />
+
+      <file href="scormcontent/locales/en.js" />
+
+    </resource>
+  </resources>
+</manifest>

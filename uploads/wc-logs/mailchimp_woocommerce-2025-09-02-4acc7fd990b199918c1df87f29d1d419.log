@@ -1,0 +1,60 @@
+2025-09-02T06:31:59+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 72 with id 705
+2025-09-02T06:32:00+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 73 with id 706
+2025-09-02T06:32:01+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 74 with id 707
+2025-09-02T17:25:51+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 75 with id 722
+2025-09-02T17:25:52+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 76 with id 723
+2025-09-02T18:23:19+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-02T18:23:19+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3513 with id 726
+2025-09-02T18:23:19+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-02T18:23:19+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-02T18:23:20+00:00 NOTICE debug :: Order ID 3513 was on-hold and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-02T18:25:08+00:00 NOTICE order_process :: Order #3513 skipped, user #1 user role is not in the list
+2025-09-02T18:28:38+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 326c4a4ab06b98d03a55caeb1eb3db08 with id 728
+2025-09-02T18:28:40+00:00 NOTICE abandoned_cart.success :: email: rich_121@hotmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=326c4a4ab06b98d03a55caeb1eb3db08
+2025-09-02T18:28:41+00:00 NOTICE integration_logic :: mailchimp_member_data_update set the user meta for rich_121@hotmail.com to subscribed because it was out of sync.
+2025-09-02T18:28:41+00:00 NOTICE cart.member.updated :: Updated rich_121@hotmail.com subscriber status to subscribedand language to en
+2025-09-02T18:28:59+00:00 NOTICE ac.cart_swap :: Deleted cart [rich_121@hotmail.com] :: ID [326c4a4ab06b98d03a55caeb1eb3db08]
+2025-09-02T18:28:59+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 1df22ab04db4a1a33c08a0fe4cf99b25 with id 729
+2025-09-02T18:29:28+00:00 NOTICE abandoned_cart.success :: email: richard@residentialfiresafety.co.uk :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=1df22ab04db4a1a33c08a0fe4cf99b25
+2025-09-02T18:29:28+00:00 NOTICE integration_logic :: mailchimp_member_data_update set the user meta for richard@residentialfiresafety.co.uk to subscribed because it was out of sync.
+2025-09-02T18:29:28+00:00 NOTICE cart.member.updated :: Updated richard@residentialfiresafety.co.uk subscriber status to subscribedand language to en
+2025-09-02T18:36:21+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 28a007b2fda44218791fb357763304de with id 731
+2025-09-02T18:36:31+00:00 NOTICE abandoned_cart.success :: email: richard.d.cowing@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=28a007b2fda44218791fb357763304de
+2025-09-02T18:36:31+00:00 NOTICE cart.member.updated :: Updated richard.d.cowing@gmail.com subscriber status to transactionaland language to en
+2025-09-02T18:37:03+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 28a007b2fda44218791fb357763304de with id 732
+2025-09-02T18:37:07+00:00 NOTICE abandoned_cart.success :: email: richard.d.cowing@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=28a007b2fda44218791fb357763304de
+2025-09-02T18:37:23+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3524 with id 733
+2025-09-02T18:37:23+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-02T18:37:23+00:00 NOTICE debug :: Order ID 3524 was pending and is now on-hold :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-02T18:46:03+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-02T18:46:03+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3524 with id 736
+2025-09-02T18:46:03+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-02T18:46:03+00:00 NOTICE handleOrderUpdate :: order_status
+2025-09-02T18:46:03+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 34 with id 737
+2025-09-02T18:46:03+00:00 NOTICE debug :: Order ID 3524 was on-hold and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-09-02T18:46:09+00:00 NOTICE member.sync :: Updated Member richard.d.cowing@gmail.com :: Array
+(
+    [status] => subscribed
+    [language] => 
+    [merge_fields] => Array
+        (
+            [FNAME] => Rich
+            [LNAME] => C
+        )
+
+    [gdpr_fields] => 
+)
+2025-09-02T18:49:50+00:00 NOTICE order.member.updated :: Updated richard.d.cowing@gmail.com subscriber status to subscribed
+2025-09-02T18:49:50+00:00 NOTICE order_submit.success :: addStoreOrder :: #3524 :: email: richard.d.cowing@gmail.com :: landing site https://residentialfiresafety.co.uk/wp-content/plugins/learndash-groups-plus/src/vendor-prefixed/stellarwp/admin-notices/src/resources/admin-notices.js?ver=1753358907 :: abandoned cart deleted [28a007b2fda44218791fb357763304de]

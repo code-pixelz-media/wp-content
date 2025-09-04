@@ -1,0 +1,36 @@
+.elementor-kit-7{--e-global-color-primary:#1C75BC;--e-global-color-secondary:#2CA6A4;--e-global-color-text:#031927;--e-global-color-accent:#BA1200;--e-global-color-5a5297d:#FFFFFF;--e-global-color-0f122b1:#F4F4F4;--e-global-color-1f7eef4:#1F1F1F;--e-global-color-3fc15c5:#E3E4E5;--e-global-color-a9e7d59:#155A92;--e-global-color-a6ec947:#901000;--e-global-color-1690864:#C8E0F4;--e-global-typography-primary-font-family:"Outfit";--e-global-typography-primary-font-weight:bold;--e-global-typography-primary-font-style:normal;--e-global-typography-secondary-font-family:"Outfit";--e-global-typography-secondary-font-weight:500;--e-global-typography-text-font-family:"Inter";--e-global-typography-text-font-size:16px;--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Quicksand";--e-global-typography-accent-font-size:16px;--e-global-typography-accent-font-weight:300;color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-size:var( --e-global-typography-text-font-size );font-weight:var( --e-global-typography-text-font-weight );}.elementor-kit-7 button,.elementor-kit-7 input[type="button"],.elementor-kit-7 input[type="submit"],.elementor-kit-7 .elementor-button{background-color:var( --e-global-color-primary );font-family:var( --e-global-typography-secondary-font-family ), Sans-serif;font-weight:var( --e-global-typography-secondary-font-weight );color:var( --e-global-color-5a5297d );border-style:solid;border-width:1px 1px 1px 1px;border-color:var( --e-global-color-primary );border-radius:8px 8px 8px 8px;padding:12px 20px 12px 20px;}.elementor-kit-7 button:hover,.elementor-kit-7 button:focus,.elementor-kit-7 input[type="button"]:hover,.elementor-kit-7 input[type="button"]:focus,.elementor-kit-7 input[type="submit"]:hover,.elementor-kit-7 input[type="submit"]:focus,.elementor-kit-7 .elementor-button:hover,.elementor-kit-7 .elementor-button:focus{background-color:var( --e-global-color-a9e7d59 );color:var( --e-global-color-5a5297d );border-style:solid;border-width:1px 1px 1px 1px;border-color:var( --e-global-color-a9e7d59 );border-radius:8px 8px 8px 8px;}.elementor-kit-7 e-page-transition{background-color:#FFBC7D;}.elementor-kit-7 p{margin-block-end:10px;}.elementor-kit-7 a{color:var( --e-global-color-primary );}.elementor-kit-7 a:hover{color:var( --e-global-color-secondary );}.elementor-kit-7 h1{font-family:"Outfit", Sans-serif;font-size:4rem;font-weight:bold;line-height:1;}.elementor-kit-7 h2{font-family:"Outfit", Sans-serif;font-size:3rem;font-weight:700;line-height:1.1;}.elementor-kit-7 h3{font-family:"Outfit", Sans-serif;font-size:2.25rem;font-weight:700;line-height:1.1;}.elementor-kit-7 h4{font-family:"Outfit", Sans-serif;font-size:1.75rem;line-height:1.1;}.elementor-kit-7 h5{font-family:"Outfit", Sans-serif;font-size:1.375rem;font-weight:600;line-height:1.1;}.elementor-kit-7 h6{font-family:"Outfit", Sans-serif;font-size:1.125rem;font-style:normal;line-height:1.1;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1230px;}.e-con{--container-max-width:1230px;--container-default-padding-top:60px;--container-default-padding-right:15px;--container-default-padding-bottom:60px;--container-default-padding-left:15px;}.elementor-widget:not(:last-child){--kit-widget-spacing:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}.site-header .site-branding{flex-direction:column;align-items:stretch;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}.site-footer .site-branding{flex-direction:column;align-items:stretch;}@media(max-width:1024px){.elementor-kit-7{font-size:var( --e-global-typography-text-font-size );}.elementor-kit-7 h1{font-size:3rem;}.elementor-kit-7 h2{font-size:2.25rem;}.elementor-kit-7 h3{font-size:1.75rem;}.elementor-kit-7 h4{font-size:1.5rem;}.elementor-kit-7 h6{font-size:1rem;}.e-con{--container-default-padding-top:45px;--container-default-padding-right:45px;--container-default-padding-bottom:45px;--container-default-padding-left:45px;}}@media(max-width:767px){.elementor-kit-7{font-size:var( --e-global-typography-text-font-size );}.elementor-kit-7 h1{font-size:2.25rem;}.elementor-kit-7 h2{font-size:1.75rem;}.elementor-kit-7 h3{font-size:1.5rem;}.elementor-kit-7 h4{font-size:1.25rem;}.elementor-kit-7 h5{font-size:1.125rem;}.elementor-kit-7 h6{font-size:0.94rem;}.e-con{--container-default-padding-top:30px;--container-default-padding-right:30px;--container-default-padding-bottom:30px;--container-default-padding-left:30px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Quicksand';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://residentialfiresafety.co.uk/wp-content/uploads/2025/07/Quicksand-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Quicksand';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('https://residentialfiresafety.co.uk/wp-content/uploads/2025/07/Quicksand-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Quicksand';
+	font-style: normal;
+	font-weight: 100;
+	font-display: auto;
+	src: url('https://residentialfiresafety.co.uk/wp-content/uploads/2025/07/Quicksand-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Quicksand';
+	font-style: normal;
+	font-weight: 900;
+	font-display: auto;
+	src: url('https://residentialfiresafety.co.uk/wp-content/uploads/2025/07/Quicksand-VariableFont_wght.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Quicksand';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: ;
+}
+/* End Custom Fonts CSS */

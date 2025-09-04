@@ -1,0 +1,80 @@
+2025-08-19T03:54:44+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-19T08:30:06+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-19T08:44:05+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-19T08:52:17+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-19T08:58:10+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-19T09:10:11+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-19T10:09:13+00:00 NOTICE sync_store :: posting data :: Array
+(
+    [store_post] => Array
+        (
+            [id] => 682e2d21dbf43
+            [is_syncing] => 
+            [platform] => woocommerce
+            [list_id] => cac5c934e8
+            [name] => Residential Fire Safety
+            [domain] => https://residentialfiresafety.co.uk
+            [email_address] => richard@residentialfiresafety.co.uk
+            [currency_code] => GBP
+            [money_format] => £
+            [primary_locale] => en_US
+            [timezone] => +00:00
+            [address] => Array
+                (
+                    [province] => CA
+                    [country] => US
+                    [country_code] => US
+                    [company] => Residential Fire Safety
+                )
+
+        )
+
+)
+2025-08-19T10:21:13+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2221 with id 450
+2025-08-19T10:21:23+00:00 NOTICE product_submit.success :: upsert :: #2221
+2025-08-19T10:26:12+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2221 with id 451
+2025-08-19T10:26:22+00:00 NOTICE product_submit.success :: upsert :: #2221
+2025-08-19T10:27:17+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 452
+2025-08-19T10:27:17+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2221 with id 453
+2025-08-19T10:27:22+00:00 NOTICE product_submit.success :: upsert :: #2221
+2025-08-19T10:27:57+00:00 NOTICE product_category_submit.success :: #17
+2025-08-19T10:30:25+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2221 with id 457
+2025-08-19T10:31:12+00:00 NOTICE product_submit.success :: upsert :: #2221
+2025-08-19T11:00:00+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2221 with id 460
+2025-08-19T11:00:50+00:00 NOTICE product_submit.success :: upsert :: #2221

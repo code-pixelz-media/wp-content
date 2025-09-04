@@ -1,0 +1,36 @@
+2025-08-15T07:07:40+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 1880 with id 314
+2025-08-15T07:07:40+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-15T07:07:41+00:00 NOTICE debug :: Order ID 1880 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/profile
+        )
+
+)
+2025-08-15T07:09:28+00:00 NOTICE order_process :: Order #1880 skipped, user #2 user role is not in the list
+2025-08-15T11:54:33+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 1999 with id 318
+2025-08-15T11:54:33+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-15T11:54:34+00:00 NOTICE debug :: Order ID 1999 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/wp-content/plugins/learndash-groups-plus/src/vendor-prefixed/stellarwp/admin-notices/src/resources/admin-notices.js?ver=1753358907
+        )
+
+)
+2025-08-15T11:56:22+00:00 NOTICE order_process :: Order #1999 skipped, user #2 user role is not in the list
+2025-08-15T12:26:59+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 2004 with id 320
+2025-08-15T12:26:59+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-15T12:27:00+00:00 NOTICE debug :: Order ID 2004 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/checkout/
+        )
+
+)
+2025-08-15T12:29:26+00:00 NOTICE order_process :: Order #2004 skipped, user #2 user role is not in the list

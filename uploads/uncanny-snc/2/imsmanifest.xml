@@ -1,0 +1,167 @@
+<?xml version="1.0" ?>
+<manifest identifier="DWTtuyiK52JO2zXd16OhZp_Tiajk_P2ZepE52dUa" version="1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location> 
+  </metadata>
+  <organizations default="articulate_rise">
+      <organization identifier="articulate_rise">
+      <title>Residential Fire Safety</title>
+      <item identifier="i1" identifierref="r1" isvisible="true">
+        <title>Residential Fire Safety</title>
+        <adlcp:datafromlms>eyJjcHYiOiJlcEU1MmRVYSIsInJsZCI6ZmFsc2V9</adlcp:datafromlms>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="r1" type="webcontent" adlcp:scormtype="sco" href="scormdriver/indexAPI.html">
+      <!-- SCORMDRIVER STUFF -->
+      <file href="scormdriver/indexAPI.html" />
+      <file href="scormdriver/preloadIntegrity.js" />
+      <file href="scormdriver/driverOptions.js" />
+      <file href="scormdriver/AICCComm.html" />
+      <file href="scormdriver/auto-scripts/AutoBookmark.js" />
+      <file href="scormdriver/auto-scripts/AutoCompleteSCO.js" />
+      <file href="scormdriver/auto-scripts/CourseExit.js" />
+      <file href="scormdriver/blank.html" />
+      <file href="scormdriver/goodbye.html" />
+      <file href="scormdriver/scormdriver.js" />
+      <file href="scormdriver/browsersniff.js" />
+
+      <!-- RUNTIME COMMON STUFF -->
+      <file href="scormcontent/index.html" />
+
+      
+        <file href="scormcontent/lib/fonts/icomoon.ttf"/>
+        <file href="scormcontent/lib/fonts/icomoon.woff"/>
+
+        <file href="scormcontent/lib/icomoon.css"/>
+        <file href="scormcontent/lib/player-0.0.11.min.js"/>
+        <file href="scormcontent/lib/lzwcompress.js"/>
+      
+
+      <!-- FRONTEND BUNDLE ASSETS -->
+      <file href="scormcontent/lib/rise/14883ac2.js" />
+<file href="scormcontent/lib/rise/5b7e2444.css" />
+<file href="scormcontent/lib/rise/1891364f.js" />
+<file href="scormcontent/lib/rise/ce4639d6.css" />
+<file href="scormcontent/lib/rise/d6ddc955.js" />
+<file href="scormcontent/lib/rise/254e83dc.js" />
+<file href="scormcontent/lib/rise/c82cca6a.js" />
+<file href="scormcontent/lib/rise/40b4cf18.js" />
+<file href="scormcontent/lib/rise/b2cebec4.js" />
+<file href="scormcontent/lib/rise/d1541c3c.js" />
+<file href="scormcontent/lib/rise/48ed4c70.js" />
+<file href="scormcontent/lib/rise/0bcec83e.js" />
+<file href="scormcontent/lib/rise/bd8404c0.js" />
+<file href="scormcontent/lib/mondrian/entry.js" />
+<file href="scormcontent/lib/mondrian/ab103845.js" />
+<file href="scormcontent/lib/mondrian/d42d1610.js" />
+<file href="scormcontent/lib/mondrian/67d86838.js" />
+<file href="scormcontent/lib/mondrian/09e37aee.js" />
+<file href="scormcontent/lib/mondrian/196251cf.js" />
+<file href="scormcontent/lib/sandbox/sandbox.html" />
+<file href="scormcontent/lib/sandbox/38319acc.js" />
+<file href="scormcontent/lib/sandbox/4adfab46.css" />
+
+
+      <!-- RUNTIME CONTENT STUFF -->
+      <file href="scormcontent/lib/fonts/Inter-Medium.woff" />
+<file href="scormcontent/lib/fonts/Inter-Black.woff" />
+<file href="scormcontent/lib/fonts/Inter-Bold.woff" />
+<file href="scormcontent/lib/fonts/Inter-Regular.woff" />
+<file href="scormcontent/lib/fonts/Inter-Light.woff" />
+<file href="scormcontent/assets/small.png" />
+<file href="scormcontent/assets/stock-image.jpg" />
+<file href="scormcontent/assets/m8pd4_/stock-image.jpg" />
+<file href="scormcontent/assets/JQpJ9t/stock-image.jpg" />
+<file href="scormcontent/assets/S7ZbSd/stock-image.jpg" />
+<file href="scormcontent/assets/man-women-meeting.jpg" />
+<file href="scormcontent/assets/smoke%20in%20corridor.jpg" />
+<file href="scormcontent/assets/leader-thinking-career-exhausted-beard.jpg" />
+<file href="scormcontent/assets/k9RxlW8mqYMdBkAn-stock-image.jpg" />
+<file href="scormcontent/assets/legal%20background.jpg" />
+<file href="scormcontent/assets/7foF7E/legal%20background.jpg" />
+<file href="scormcontent/assets/Fire%20triangle%20RFS.png" />
+<file href="scormcontent/assets/in-Iw-/stock-image.jpg" />
+<file href="scormcontent/assets/Bins.jpg" />
+<file href="scormcontent/assets/coal.jpg" />
+<file href="scormcontent/assets/petrol%20can.jpg" />
+<file href="scormcontent/assets/Gas.jpg" />
+<file href="scormcontent/assets/Sawdust.jpg" />
+<file href="scormcontent/assets/80mm_Rockwool_Cavity_Wall_Insulation_I208_0.jpg" />
+<file href="scormcontent/assets/3Ge4s0/stock-image.jpg" />
+<file href="scormcontent/assets/cooker%20fire.jpg" />
+<file href="scormcontent/assets/an-electrical-fuse-board-with-a-blue-spark.jpg" />
+<file href="scormcontent/assets/cigarette%20end.jpg" />
+<file href="scormcontent/assets/vK60U4mjpqFJ6LV8-stock-image.jpg" />
+<file href="scormcontent/assets/Fire-Extinguishers-safety-training-online-UK.jpg" />
+<file href="scormcontent/assets/ZC_iNA/Fire%20triangle%20RFS.png" />
+<file href="scormcontent/assets/C69_Il/stock-image.jpg" />
+<file href="scormcontent/assets/Accidental%20fires.png" />
+<file href="scormcontent/assets/leaving%20cooking.jpg" />
+<file href="scormcontent/assets/covering%20a%20heater.jpg" />
+<file href="scormcontent/assets/faulty%20electrical%20appliance.jpg" />
+<file href="scormcontent/assets/cigarette.jpg" />
+<file href="scormcontent/assets/dumpsterfire_sstock.jpg" />
+<file href="scormcontent/assets/Jpeg%20logo%20shield.jpg" />
+<file href="scormcontent/assets/Risk%20matrix.jpg" />
+<file href="scormcontent/assets/Probability.jpg" />
+<file href="scormcontent/assets/Severity.jpg" />
+<file href="scormcontent/assets/Communal%20area.jpg" />
+<file href="scormcontent/assets/E-scooter%20fire%20still%20image.jpg" />
+<file href="scormcontent/assets/IMG_0030.jpg" />
+<file href="scormcontent/assets/electrical%20cupboard%20with%20items.jpg" />
+<file href="scormcontent/assets/overloaded%20cupboard.jpg" />
+<file href="scormcontent/assets/Fire%20hazards%20in%20the%20home.jpg" />
+<file href="scormcontent/assets/zxVGWs/petrol%20can.jpg" />
+<file href="scormcontent/assets/m8iTRo/covering%20a%20heater.jpg" />
+<file href="scormcontent/assets/hoarding-disorder.jpg" />
+<file href="scormcontent/assets/Overloaded%20electrical%20socket2.jpg" />
+<file href="scormcontent/assets/TKsiAG/E-scooter%20fire%20still%20image.jpg" />
+<file href="scormcontent/assets/Safety%20equipment.jpg" />
+<file href="scormcontent/assets/compartmentation.jpg" />
+<file href="scormcontent/assets/Damaged%20fire%20door%20crop.jpg" />
+<file href="scormcontent/assets/Loft%20space%20Compartmentation.jpg" />
+<file href="scormcontent/assets/Door%20checks.jpg" />
+<file href="scormcontent/assets/Fire%20compartment.jpg" />
+<file href="scormcontent/assets/EML.jpg" />
+<file href="scormcontent/assets/Picture.jpg" />
+<file href="scormcontent/assets/Fault%202.jpg" />
+<file href="scormcontent/assets/IMG_4901.jpg" />
+<file href="scormcontent/assets/Dry%20riser%20outlet.jpg" />
+<file href="scormcontent/assets/What%20Are%20Dry%20Risers%20and%20Where%20Are%20They%20Used_.mp4" />
+<file href="scormcontent/assets/What%20Are%20Dry%20Risers%20and%20Where%20Are%20They%20Used_.jpg" />
+<file href="scormcontent/assets/Firefighting%20lift.jpg" />
+<file href="scormcontent/assets/20241111_091159.jpg" />
+<file href="scormcontent/assets/dorgard-pro-black-insitu.jpg" />
+<file href="scormcontent/assets/fire-extinguisher.jpg" />
+<file href="scormcontent/assets/MF5748-A5P-V-xl.png" />
+<file href="scormcontent/assets/stay-indoors-stay-put-fire-action-notice-sign-for-flats-and-apartments.jpg" />
+<file href="scormcontent/assets/RFS%20Fire%20action%20notice%202.png" />
+<file href="scormcontent/assets/RFS%20Fire%20safety%20poster.png" />
+<file href="scormcontent/assets/uY-Dks/city.jpg" />
+<file href="scormcontent/assets/communal%20smoking%20sign.jpg" />
+<file href="scormcontent/assets/Gas%20and%20electrical%20sign.jpg" />
+<file href="scormcontent/assets/Oxygen.jpg" />
+<file href="scormcontent/assets/fire%20service%20access.jpg" />
+<file href="scormcontent/assets/access%20road.jpg" />
+<file href="scormcontent/assets/Smoke.jpg" />
+<file href="scormcontent/assets/BCzAnv/Risk%20matrix.jpg" />
+<file href="scormcontent/assets/kG4S3Q/Fire%20triangle%20RFS.png" />
+<file href="scormcontent/assets/High-Medium-Low%20risk%20matrix.jpg" />
+<file href="scormcontent/assets/uCrkf4jZtbhu1K1l-stock-image.jpg" />
+<file href="scormcontent/assets/NaPyFE/vw.jpg" />
+<file href="scormcontent/assets/lkvg20YN3H-qx9aI.png" />
+
+      <file href="scormcontent/locales/en.js" />
+
+    </resource>
+  </resources>
+</manifest>

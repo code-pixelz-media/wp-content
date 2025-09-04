@@ -1,0 +1,173 @@
+2025-08-18T06:16:19+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-18T06:22:07+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-18T07:10:47+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 434af3c365b6e1da600204d230d4c582 with id 330
+2025-08-18T07:10:58+00:00 NOTICE abandoned_cart.success :: email: utsavsinghrathour@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=434af3c365b6e1da600204d230d4c582
+2025-08-18T07:10:59+00:00 NOTICE cart.member.updated :: Updated utsavsinghrathour@gmail.com subscriber status to transactionaland language to en
+2025-08-18T07:12:36+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 434af3c365b6e1da600204d230d4c582 with id 331
+2025-08-18T07:13:02+00:00 NOTICE abandoned_cart.success :: email: utsavsinghrathour@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=434af3c365b6e1da600204d230d4c582
+2025-08-18T07:13:58+00:00 NOTICE ac.cart_swap :: Deleted cart [utsavsinghrathour@gmail.com] :: ID [434af3c365b6e1da600204d230d4c582]
+2025-08-18T07:13:59+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id c4a90cc27fceb240f76b372e9c80eebd with id 332
+2025-08-18T07:14:09+00:00 NOTICE abandoned_cart.success :: email: utsav.singh.rathour@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=c4a90cc27fceb240f76b372e9c80eebd
+2025-08-18T07:14:10+00:00 NOTICE cart.member.updated :: Updated utsav.singh.rathour@gmail.com subscriber status to transactionaland language to en
+2025-08-18T07:14:18+00:00 NOTICE ac.cart_swap :: Deleted cart [utsav.singh.rathour@gmail.com] :: ID [c4a90cc27fceb240f76b372e9c80eebd]
+2025-08-18T07:14:18+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id a9aef6190a8190cd81c4376bb6c4d0a0 with id 333
+2025-08-18T07:14:19+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 16 with id 334
+2025-08-18T07:14:20+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 2036 with id 335
+2025-08-18T07:14:20+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-18T07:14:21+00:00 NOTICE debug :: Order ID 2036 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/cart/
+        )
+
+)
+2025-08-18T07:14:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-18T07:14:23+00:00 NOTICE abandoned_cart.success :: email: utsa.v.singh.rathour@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=a9aef6190a8190cd81c4376bb6c4d0a0
+2025-08-18T07:14:24+00:00 NOTICE cart.member.updated :: Updated utsa.v.singh.rathour@gmail.com subscriber status to transactionaland language to en
+2025-08-18T07:14:25+00:00 NOTICE member.sync :: Updated Member utsa.v.singh.rathour@gmail.com :: Array
+(
+    [status] => subscribed
+    [language] => 
+    [merge_fields] => Array
+        (
+            [FNAME] => Utsav
+            [LNAME] => Singh Rathour
+        )
+
+    [gdpr_fields] => 
+)
+2025-08-18T07:16:22+00:00 NOTICE order.member.updated :: Updated utsa.v.singh.rathour@gmail.com subscriber status to subscribedand language to en
+2025-08-18T07:16:22+00:00 NOTICE order_submit.success :: addStoreOrder :: #2036 :: email: utsa.v.singh.rathour@gmail.com :: landing site https://residentialfiresafety.co.uk/cart/ :: abandoned cart deleted [a9aef6190a8190cd81c4376bb6c4d0a0]
+2025-08-18T07:18:48+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-18T07:18:48+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 2036 with id 338
+2025-08-18T07:18:48+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-18T07:18:48+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-18T07:18:48+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 16 with id 339
+2025-08-18T07:18:49+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-18T07:18:49+00:00 NOTICE debug :: Order ID 2036 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-18T07:19:21+00:00 NOTICE member.sync :: Updated Member utsa.v.singh.rathour@gmail.com :: Array
+(
+    [status] => subscribed
+    [language] => 
+    [merge_fields] => Array
+        (
+            [FNAME] => Utsav
+            [LNAME] => Singh Rathour
+        )
+
+    [gdpr_fields] => 
+)
+2025-08-18T07:20:23+00:00 NOTICE order.member.updated :: Updated utsa.v.singh.rathour@gmail.com subscriber status to subscribed
+2025-08-18T07:20:23+00:00 NOTICE order_submit.success :: updateStoreOrder :: #2036 :: email: utsa.v.singh.rathour@gmail.com
+2025-08-18T07:25:15+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 2043 with id 340
+2025-08-18T07:25:15+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-18T07:25:16+00:00 NOTICE debug :: Order ID 2043 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/checkout/
+        )
+
+)
+2025-08-18T07:26:14+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 17 with id 342
+2025-08-18T07:27:20+00:00 NOTICE order_process :: Order #2043 skipped, user #2 user role is not in the list
+2025-08-18T09:10:48+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-18T11:10:57+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 344
+2025-08-18T11:10:57+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2130 with id 345
+2025-08-18T11:11:22+00:00 NOTICE product_submit.success :: upsert :: #2130
+2025-08-18T11:11:22+00:00 NOTICE product_category_submit.success :: #17
+2025-08-18T11:11:34+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2130 with id 349
+2025-08-18T11:12:20+00:00 NOTICE product_submit.success :: upsert :: #2130
+2025-08-18T11:13:22+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2132 with id 352
+2025-08-18T11:13:39+00:00 NOTICE product_submit.success :: upsert :: #2132
+2025-08-18T11:13:40+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 353
+2025-08-18T11:13:40+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2132 with id 354
+2025-08-18T11:13:50+00:00 NOTICE product_submit.success :: upsert :: #2132
+2025-08-18T11:13:51+00:00 NOTICE product_category_submit.success :: #17
+2025-08-18T11:15:37+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2134 with id 358
+2025-08-18T11:15:48+00:00 NOTICE product_submit.success :: upsert :: #2134
+2025-08-18T11:15:50+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 359
+2025-08-18T11:15:50+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2134 with id 360
+2025-08-18T11:15:59+00:00 NOTICE product_submit.success :: upsert :: #2134
+2025-08-18T11:16:00+00:00 NOTICE product_category_submit.success :: #17
+2025-08-18T11:16:27+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2134 with id 364
+2025-08-18T11:16:52+00:00 NOTICE product_submit.success :: upsert :: #2134
+2025-08-18T11:17:11+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 367
+2025-08-18T11:17:11+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2136 with id 368
+2025-08-18T11:17:28+00:00 NOTICE product_submit.success :: upsert :: #2136
+2025-08-18T11:17:29+00:00 NOTICE product_category_submit.success :: #17
+2025-08-18T11:17:35+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 40 with id 372
+2025-08-18T11:17:35+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2136 with id 373
+2025-08-18T11:17:57+00:00 NOTICE product_submit.success :: upsert :: #2136
+2025-08-18T11:17:58+00:00 NOTICE product_category_submit.success :: #40
+2025-08-18T11:18:22+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 40 with id 376
+2025-08-18T11:18:22+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2138 with id 377
+2025-08-18T11:18:55+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2140 with id 381
+2025-08-18T11:19:03+00:00 NOTICE product_submit.success :: upsert :: #2138
+2025-08-18T11:19:03+00:00 NOTICE product_category_submit.success :: #40
+2025-08-18T11:19:04+00:00 NOTICE product_submit.success :: upsert :: #2140
+2025-08-18T11:19:22+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 382
+2025-08-18T11:19:22+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 40 with id 383
+2025-08-18T11:19:22+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2140 with id 384
+2025-08-18T11:19:46+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2142 with id 388
+2025-08-18T11:20:07+00:00 NOTICE product_submit.success :: upsert :: #2140
+2025-08-18T11:20:08+00:00 NOTICE product_category_submit.success :: #40
+2025-08-18T11:20:14+00:00 NOTICE product_submit.success :: upsert :: #2142
+2025-08-18T11:20:15+00:00 NOTICE product_category_submit.success :: #17
+2025-08-18T11:20:40+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2144 with id 394
+2025-08-18T11:21:02+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 395
+2025-08-18T11:21:07+00:00 NOTICE product_submit.success :: upsert :: #2144
+2025-08-18T11:21:13+00:00 NOTICE product_category_submit.success :: #17
+2025-08-18T11:21:55+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 400
+2025-08-18T11:21:55+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2147 with id 401
+2025-08-18T11:22:11+00:00 NOTICE product_submit.success :: upsert :: #2147
+2025-08-18T11:22:11+00:00 NOTICE product_category_submit.success :: #17
+2025-08-18T11:23:41+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2149 with id 405
+2025-08-18T11:24:16+00:00 NOTICE product_submit.success :: upsert :: #2149
+2025-08-18T11:24:32+00:00 NOTICE action_scheduler.queue_job :: Mailchimp_WooCommerce_Single_Product_Category starts in 6 seconds :: obj_id 17 with id 406
+2025-08-18T11:24:32+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2149 with id 407
+2025-08-18T11:25:25+00:00 NOTICE product_submit.success :: upsert :: #2149
+2025-08-18T11:25:26+00:00 NOTICE product_category_submit.success :: #17
+2025-08-18T11:29:35+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2147 with id 415
+2025-08-18T11:30:24+00:00 NOTICE product_submit.success :: upsert :: #2147
+2025-08-18T11:32:11+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2144 with id 422
+2025-08-18T11:32:26+00:00 NOTICE product_submit.success :: upsert :: #2144
+2025-08-18T11:32:48+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2142 with id 425
+2025-08-18T11:33:20+00:00 NOTICE product_submit.success :: upsert :: #2142
+2025-08-18T11:33:22+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2140 with id 428
+2025-08-18T11:33:50+00:00 NOTICE product_submit.success :: upsert :: #2140
+2025-08-18T11:33:54+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2138 with id 431
+2025-08-18T11:34:01+00:00 NOTICE product_submit.success :: upsert :: #2138
+2025-08-18T11:34:33+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2136 with id 434
+2025-08-18T11:34:58+00:00 NOTICE product_submit.success :: upsert :: #2136
+2025-08-18T11:35:04+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2134 with id 437
+2025-08-18T11:35:22+00:00 NOTICE product_submit.success :: upsert :: #2134
+2025-08-18T11:35:38+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2132 with id 440
+2025-08-18T11:35:59+00:00 NOTICE product_submit.success :: upsert :: #2132
+2025-08-18T11:36:11+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Product starts in 5 seconds :: obj_id 2130 with id 443
+2025-08-18T11:36:22+00:00 NOTICE product_submit.success :: upsert :: #2130

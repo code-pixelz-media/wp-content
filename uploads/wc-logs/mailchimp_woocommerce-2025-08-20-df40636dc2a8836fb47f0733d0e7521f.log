@@ -1,0 +1,82 @@
+2025-08-20T09:16:37+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 152412e26876c7cf8aa358987fc2e981 with id 473
+2025-08-20T09:16:42+00:00 NOTICE abandoned_cart.success :: email: ut.sav.singh.rathour@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=152412e26876c7cf8aa358987fc2e981
+2025-08-20T09:16:42+00:00 NOTICE cart.member.updated :: Updated ut.sav.singh.rathour@gmail.com subscriber status to transactionaland language to en
+2025-08-20T09:16:57+00:00 NOTICE ac.cart_swap :: Deleted cart [ut.sav.singh.rathour@gmail.com] :: ID [152412e26876c7cf8aa358987fc2e981]
+2025-08-20T09:16:58+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id c4a90cc27fceb240f76b372e9c80eebd with id 475
+2025-08-20T09:17:01+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 19 with id 476
+2025-08-20T09:17:01+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 2240 with id 477
+2025-08-20T09:17:01+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:17:02+00:00 NOTICE debug :: Order ID 2240 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/
+        )
+
+)
+2025-08-20T09:17:21+00:00 NOTICE abandoned_cart.success :: email: utsav.singh.rathour@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=c4a90cc27fceb240f76b372e9c80eebd
+2025-08-20T09:17:22+00:00 NOTICE cart.member.updated :: Updated utsav.singh.rathour@gmail.com subscriber status to transactionaland language to en
+2025-08-20T09:17:23+00:00 NOTICE member.sync :: Updated Member ut.sav.singh.rathour@gmail.com :: Array
+(
+    [status] => subscribed
+    [language] => 
+    [merge_fields] => Array
+        (
+            [FNAME] => Utsav
+            [LNAME] => Singh Rathour
+        )
+
+    [gdpr_fields] => 
+)
+2025-08-20T09:18:08+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:18:08+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:18:09+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:18:09+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 19 with id 481
+2025-08-20T09:18:09+00:00 NOTICE debug :: Order ID 2240 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-20T09:18:49+00:00 NOTICE member.sync :: Updated Member ut.sav.singh.rathour@gmail.com :: Array
+(
+    [status] => subscribed
+    [language] => 
+    [merge_fields] => Array
+        (
+            [FNAME] => Utsav
+            [LNAME] => Singh Rathour
+        )
+
+    [gdpr_fields] => 
+)
+2025-08-20T09:20:36+00:00 NOTICE order.member.updated :: Updated ut.sav.singh.rathour@gmail.com subscriber status to subscribed
+2025-08-20T09:20:36+00:00 NOTICE order_submit.success :: addStoreOrder :: #2240 :: email: ut.sav.singh.rathour@gmail.com :: landing site https://residentialfiresafety.co.uk/wp-content/plugins/learndash-groups-plus/src/vendor-prefixed/stellarwp/admin-notices/src/resources/admin-notices.js?ver=1753358907
+2025-08-20T09:27:20+00:00 NOTICE ac.cart_swap :: Deleted cart [utsav.singh.rathour@gmail.com] :: ID [c4a90cc27fceb240f76b372e9c80eebd]
+2025-08-20T09:27:21+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 152412e26876c7cf8aa358987fc2e981 with id 482
+2025-08-20T09:27:22+00:00 NOTICE abandoned_cart.success :: email: ut.sav.singh.rathour@gmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=152412e26876c7cf8aa358987fc2e981
+2025-08-20T09:27:45+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 2244 with id 483
+2025-08-20T09:27:45+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:27:45+00:00 NOTICE debug :: Order ID 2244 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/checkout/order-received/2240/?key=wc_order_GqoBd06CGmkMg
+        )
+
+)
+2025-08-20T09:28:14+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:28:14+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:28:14+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:28:19+00:00 NOTICE debug :: Order ID 2244 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-20T09:28:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:28:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:28:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:28:21+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-20T09:30:23+00:00 NOTICE order.member.updated :: Updated ut.sav.singh.rathour@gmail.com subscriber status to subscribed
+2025-08-20T09:30:23+00:00 NOTICE order_submit.success :: addStoreOrder :: #2244 :: email: ut.sav.singh.rathour@gmail.com :: abandoned cart deleted [152412e26876c7cf8aa358987fc2e981]

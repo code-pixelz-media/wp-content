@@ -1,0 +1,212 @@
+2025-08-29T04:23:40+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-29T04:48:08+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3001 with id 531
+2025-08-29T04:48:08+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T04:48:09+00:00 NOTICE debug :: Order ID 3001 was pending and is now on-hold :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-29T04:50:04+00:00 NOTICE order_process :: Order #3001 skipped, user #2 user role is not in the list
+2025-08-29T08:14:36+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Cart_Update queued :: obj_id 326c4a4ab06b98d03a55caeb1eb3db08 with id 533
+2025-08-29T08:15:01+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3223 with id 534
+2025-08-29T08:15:01+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T08:15:02+00:00 NOTICE debug :: Order ID 3223 was pending and is now on-hold :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-29T08:15:25+00:00 NOTICE abandoned_cart.success :: email: rich_121@hotmail.com :: checkout_url: https://residentialfiresafety.co.uk/checkout/?mc_cart_id=326c4a4ab06b98d03a55caeb1eb3db08
+2025-08-29T08:15:25+00:00 NOTICE integration_logic :: mailchimp_member_data_update set the user meta for rich_121@hotmail.com to subscribed because it was out of sync.
+2025-08-29T08:15:25+00:00 NOTICE cart.member.updated :: Updated rich_121@hotmail.com subscriber status to subscribedand language to en
+2025-08-29T08:26:10+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T08:26:10+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3223 with id 537
+2025-08-29T08:26:10+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T08:26:10+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T08:26:10+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 20 with id 538
+2025-08-29T08:26:11+00:00 NOTICE debug :: Order ID 3223 was on-hold and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-29T08:26:20+00:00 NOTICE member.sync :: Updated Member rich_121@hotmail.com :: Array
+(
+    [status] => subscribed
+    [language] => 
+    [merge_fields] => Array
+        (
+            [FNAME] => Richard
+            [LNAME] => C
+        )
+
+    [gdpr_fields] => 
+)
+2025-08-29T08:28:31+00:00 NOTICE order.member.updated :: Updated rich_121@hotmail.com subscriber status to subscribed
+2025-08-29T08:28:31+00:00 NOTICE order_submit.success :: addStoreOrder :: #3223 :: email: rich_121@hotmail.com :: landing site https://residentialfiresafety.co.uk/wp-content/plugins/learndash-groups-plus/src/vendor-prefixed/stellarwp/admin-notices/src/resources/admin-notices.js?ver=1753358907 :: abandoned cart deleted [326c4a4ab06b98d03a55caeb1eb3db08]
+2025-08-29T09:09:51+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3333 with id 539
+2025-08-29T09:09:51+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:09:52+00:00 NOTICE debug :: Order ID 3333 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/
+        )
+
+)
+2025-08-29T09:10:48+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:10:48+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:10:48+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:10:48+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 66 with id 543
+2025-08-29T09:10:49+00:00 NOTICE debug :: Order ID 3333 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-29T09:11:46+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:11:46+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:11:46+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:13:23+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:13:23+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3333 with id 547
+2025-08-29T09:13:23+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:13:23+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:13:23+00:00 NOTICE debug :: Order ID 3333 was completed and is now processing :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-29T09:13:25+00:00 NOTICE order.member.updated :: Updated chakramanijoshi+check123@gmail.com subscriber status to transactional
+2025-08-29T09:13:25+00:00 NOTICE order_submit.success :: addStoreOrder :: #3333 :: email: chakramanijoshi+check123@gmail.com :: landing site https://residentialfiresafety.co.uk/wp-content/plugins/learndash-groups-plus/src/vendor-prefixed/stellarwp/admin-notices/src/resources/admin-notices.js?ver=1753358907
+2025-08-29T09:13:34+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:13:34+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:13:34+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:13:34+00:00 NOTICE debug :: Order ID 3333 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-29T09:15:23+00:00 NOTICE order.member.updated :: Updated chakramanijoshi+check123@gmail.com subscriber status to transactional
+2025-08-29T09:15:23+00:00 NOTICE order_submit.success :: updateStoreOrder :: #3333 :: email: chakramanijoshi+check123@gmail.com
+2025-08-29T09:18:10+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 3363 with id 548
+2025-08-29T09:18:12+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:18:12+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:18:12+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:18:13+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:18:13+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:18:14+00:00 NOTICE debug :: Order ID 3363 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/
+        )
+
+)
+2025-08-29T09:18:14+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:18:14+00:00 NOTICE debug :: Order ID 3363 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-29T09:18:14+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-29T09:19:29+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 68 with id 550
+2025-08-29T09:19:30+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_User_Submit queued :: obj_id 69 with id 551
+2025-08-29T09:19:47+00:00 NOTICE order.member.updated :: Updated chakramanijoshi+dragongroup@gmail.com subscriber status to transactionaland language to en
+2025-08-29T09:19:47+00:00 NOTICE order_submit.success :: addStoreOrder :: #3363 :: email: chakramanijoshi+dragongroup@gmail.com :: landing site https://residentialfiresafety.co.uk/
+2025-08-29T11:18:08+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)
+2025-08-29T11:21:53+00:00 DEBUG mailchimp_events :: mailchimp beacon tracking payload  :: Array
+(
+    [timestamp] => 2025-08-29T11:21:53.973Z
+    [sentAt] => 2025-08-29T11:21:53.973Z
+    [context] => Array
+        (
+            [internal_mc_user] => 
+            [user_id] => 235985922
+            [login_id] => 253063342
+            [company_id] => 
+            [pseudonym_id] => 
+            [_mc_anon_id] => 3f53ba62373ddfb35bc2709a0b0db58e
+        )
+
+    [properties] => Array
+        (
+            [org] => sbseg
+            [purpose] => prod
+            [scope] => mc
+            [initiative_name] => strategic_partners
+            [scope_area] => embedded_app
+            [screen] => https://residentialfiresafety.co.uk/wp-admin/admin.php?page=mailchimp-woocommerce&tab=logs
+            [object] => integration
+            [object_detail] => log_settings
+            [action] => viewed
+            [ui_object] => '
+            [ui_object_detail] => '
+            [ui_action] => '
+            [ui_access_point] => '
+            [integration_name] => woocommerce
+            [integration_id] => 366074603122
+        )
+
+    [event] => integration:viewed
+)
+2025-08-29T11:21:54+00:00 DEBUG event_tracer :: log_settings :: Array
+(
+    [id] => 18d0d876-0007-55f1-be3e-21242edcd373
+)
+2025-08-29T11:22:23+00:00 DEBUG mailchimp_events :: mailchimp beacon tracking payload  :: Array
+(
+    [timestamp] => 2025-08-29T11:22:23.933Z
+    [sentAt] => 2025-08-29T11:22:23.932Z
+    [context] => Array
+        (
+            [internal_mc_user] => 
+            [user_id] => 235985922
+            [login_id] => 253063342
+            [company_id] => 
+            [pseudonym_id] => 
+            [_mc_anon_id] => 3f53ba62373ddfb35bc2709a0b0db58e
+        )
+
+    [properties] => Array
+        (
+            [org] => sbseg
+            [purpose] => prod
+            [scope] => mc
+            [initiative_name] => strategic_partners
+            [scope_area] => embedded_app
+            [screen] => https://residentialfiresafety.co.uk/wp-admin/admin.php?page=mailchimp-woocommerce&tab=logs
+            [object] => integration
+            [object_detail] => log_settings
+            [action] => engaged
+            [ui_object] => dropdown
+            [ui_object_detail] => log_preferences
+            [ui_action] => clicked
+            [ui_access_point] => center
+            [integration_name] => woocommerce
+            [integration_id] => 366074603122
+        )
+
+    [event] => integration:engaged
+)
+2025-08-29T11:22:24+00:00 DEBUG event_tracer :: log_settings :: Array
+(
+    [id] => ef115585-71e6-5f95-82a9-bec1730a6333
+)
+2025-08-29T15:52:21+00:00 NOTICE admin :: updated GDPR fields :: Array
+(
+    [fields] => Array
+        (
+        )
+
+)

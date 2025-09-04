@@ -1,0 +1,20 @@
+2025-08-27T04:48:10+00:00 NOTICE action_scheduler.queue_job :: MailChimp_WooCommerce_Single_Order starts in 90 seconds :: obj_id 2804 with id 515
+2025-08-27T04:48:10+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-27T04:48:10+00:00 NOTICE debug :: Order ID 2804 was pending and is now processing :: Array
+(
+    [new_order] => 1
+    [tracking] => Array
+        (
+            [landing_site] => https://residentialfiresafety.co.uk/profile/?user_switched=true&switched_back=true
+        )
+
+)
+2025-08-27T04:49:09+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-27T04:49:09+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-27T04:49:09+00:00 NOTICE handleOrderUpdate :: order_status
+2025-08-27T04:49:09+00:00 NOTICE debug :: Order ID 2804 was processing and is now completed :: Array
+(
+    [new_order] => 
+    [tracking] => 
+)
+2025-08-27T04:50:48+00:00 NOTICE order_process :: Order #2804 skipped, user #2 user role is not in the list
